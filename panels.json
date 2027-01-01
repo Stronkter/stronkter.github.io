@@ -1,0 +1,15 @@
+{
+  "client_id": "https://stronkter.github.io/panels.json",
+  "client_name": "Panels",
+  "client_uri": "https://stronkter.github.io/",
+  "redirect_uris": [
+    "http://localhost:43119/callback",
+    "http://127.0.0.1:43119/callback",
+    "http://localhost:43120/callback",
+    "http://127.0.0.1:43120/callback"
+  ],
+  "application_type": "native",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
